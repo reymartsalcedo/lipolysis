@@ -50,7 +50,7 @@ The reaction-diffusion model for ATGL-clustering reads:
 where we use the following three radial Gaussian profiles of ATGL concentration $a(x)=a_{3}(r, \theta)$ to study the effects of clustering: the radially homogeneous distribution,
 ```math
 \begin{equation*}
-	a_{3}^{(1)}(r,\theta) = \frac{1}{s\sqrt{2\pi}} e^{-\frac{1}{2}\qty(\frac{r - \overline{r}}{s})}, \quad \theta \in [0, 2\pi],
+	a_{3}^{(1)}(r,\theta) = \frac{1}{s\sqrt{2\pi}} e^{-\frac{1}{2}\left(\frac{r - \overline{r}}{s}\right)}, \quad \theta \in [0, 2\pi],
 \end{equation*}
 ```
 the two clusters distribution,
@@ -58,7 +58,7 @@ the two clusters distribution,
 \begin{equation*}
 	a_{3}^{(2)}(r,\theta) =
 	\begin{cases}
-		\frac{\alpha_{1}}{s\sqrt{2\pi}} e^{-\frac{1}{2}\qty(\frac{r - \overline{r}}{s})}, & \theta \in [-\pi/8, \pi/8] \cup [7\pi/8, 9\pi/8], \\
+		\frac{\alpha_{1}}{s\sqrt{2\pi}} e^{-\frac{1}{2}\left(\frac{r - \overline{r}}{s}\right)}, & \theta \in [-\pi/8, \pi/8] \cup [7\pi/8, 9\pi/8], \\
 		0, & \text{elsewhere},
 	\end{cases}
 \end{equation*}
@@ -68,7 +68,7 @@ and the four clusters distribution,
 \begin{equation*}
 	a_{3}^{(4)}(r,\theta) =
 	\begin{cases}
-		\frac{\alpha_{2}}{s\sqrt{2\pi}} e^{-\frac{1}{2}\qty(\frac{r - \overline{r}}{s})}, & \theta \in [0, \pi/4] \cup [\pi/2, 3\pi/4] \cup [\pi, 5\pi/4] \cup [3\pi/2, 7\pi/4], \\
+		\frac{\alpha_{2}}{s\sqrt{2\pi}} e^{-\frac{1}{2}\left(\frac{r - \overline{r}}{s}\right)}, & \theta \in [0, \pi/4] \cup [\pi/2, 3\pi/4] \cup [\pi, 5\pi/4] \cup [3\pi/2, 7\pi/4], \\
 		0, & \text{elsewhere},
 	\end{cases}
 \end{equation*}
