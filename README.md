@@ -75,5 +75,5 @@ and the four clusters distribution,
 ```
 where the constants $\alpha_{1}$, $\alpha_{2}$ are chosen so that the total mass of ATGL is equal in each profile, i.e.
 ```math
-\int_{\Omega_{2}} a_{3}^{(1)} \dd{x} = \int_{\Omega_{2}} a_{3}^{(2)} \dd{x} = \int_{\Omega_{2}} a_{3}^{(4)} \dd{x}.
+\int_{\Omega_{2}} a_{3}^{(1)} \textrm{d}x = \int_{\Omega_{2}} a_{3}^{(2)} \textrm{d}x = \int_{\Omega_{2}} a_{3}^{(4)} \textrm{d}x.
 ```
