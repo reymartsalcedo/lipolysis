@@ -2,7 +2,7 @@
 
 The repository contains the supplementary materials for the dissertation "Lipolysis on Lipid Droplets: Mathematical Modelling, Analysis, and Numerical Simulations" and the paper "Lipolysis on lipid droplets: Mathematical Modelling and Numerical Discretisations".
 
-** Reaction-Diffusion-Interface Model **\
+**Reaction-Diffusion-Interface Model**\
 The reaction-diffusion-interface model reads:
 ```math
 \begin{equation*}
@@ -26,7 +26,7 @@ The reaction-diffusion-interface model reads:
 ```
 where the ATGL profile $a(x)$ is a radially homogeneous Gaussian distribution.
 
-** ATGL-Clustering Model **\
+**ATGL-Clustering Model**\
 The reaction-diffusion model for ATGL-clustering reads:
 ```math
 \begin{equation*}
