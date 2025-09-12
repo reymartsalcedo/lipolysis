@@ -24,7 +24,7 @@ The reaction-diffusion-interface model reads:
 	\end{split}
 \end{equation*}
 ```
-where the ATGL profile $a(x)$ is a radially homogeneous Gaussian distribution.
+where the ATGL profile $a(x) = a_{3}^{(1)}(r,\theta)$ is a radially homogeneous Gaussian distribution defined below.
 
 **ATGL-Clustering Model**\
 The reaction-diffusion model for ATGL-clustering reads:
